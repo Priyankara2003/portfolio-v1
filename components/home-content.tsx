@@ -9,6 +9,12 @@ interface HomeContentProps {
 }
 
 export default function HomeContent({ setActiveSection }: HomeContentProps) {
+    const handleDownloadCV = () => {
+      const cvUrl = "https://drive.google.com/uc?export=download&id=1Lo50DM_vS2Ab-caUGjBBvDfgmEFcMzQ6";
+
+      window.open(cvUrl, '_blank');
+    };
+
     return (
       <div className="relative z-10 flex flex-column items-center md:items-start">
         <div className="text-center md:text-left">
@@ -63,6 +69,7 @@ export default function HomeContent({ setActiveSection }: HomeContentProps) {
           <motion.button
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
+            onClick={handleDownloadCV}
             className="py-2 px-4 bg-transparent hover:bg-white/5 text-white rounded-full font-semibold transition-all duration-300 border border-white/40 hover:border-white/60 flex items-center gap-2 justify-center min-w-[140px]"
           >
             <Download className="w-4 h-4" />
