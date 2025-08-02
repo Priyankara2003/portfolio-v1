@@ -34,9 +34,9 @@ function ContactForm({ onBack }: { onBack: () => void }) {
         message: formData.message,
       };
 
-      const serviceId = 'service_6mqceyn';
-      const templateId = 'template_3dovjwb';
-      const publicKey = 'YEsT9y2FIwdOFbqjs';
+      const serviceId = process.env.EMAILJS_SERVICE_ID!;
+      const templateId = process.env.EMAILJS_TEMPLATE_ID!;
+      const publicKey = process.env.EMAILJS_PUBLIC_KEY!;
 
       const emailjs = await import('@emailjs/browser');
 
