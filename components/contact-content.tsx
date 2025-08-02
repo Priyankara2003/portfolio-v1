@@ -34,9 +34,12 @@ function ContactForm({ onBack }: { onBack: () => void }) {
         message: formData.message,
       };
 
-      const serviceId = process.env.EMAILJS_SERVICE_ID!;
-      const templateId = process.env.EMAILJS_TEMPLATE_ID!;
-      const publicKey = process.env.EMAILJS_PUBLIC_KEY!;
+       const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!;
+       const templateId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID!;
+       const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!;
+
+       // Debug: Check if environment variables are loaded
+       console.log('EmailJS Config:', { serviceId, templateId, publicKey: publicKey ? '***' : 'undefined' });
 
       const emailjs = await import('@emailjs/browser');
 
@@ -72,7 +75,7 @@ function ContactForm({ onBack }: { onBack: () => void }) {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
-      className="relative z-10 w-full"
+      className="relative z-10 w-full mt-12"
     >
       <div className="flex items-center gap-4 mb-6 lg:mb-8">
         <motion.button
