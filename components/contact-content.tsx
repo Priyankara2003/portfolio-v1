@@ -201,7 +201,7 @@ export default function ContactContent() {
       className="relative z-10 w-full h-full overflow-y-auto md:overflow-visible"
     >
       <div className="p-2 md:p-0">
-        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6 lg:mb-8 text-center lg:text-left">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 lg:mb-6 text-center lg:text-left">
           Contact Me
         </h1>
 
