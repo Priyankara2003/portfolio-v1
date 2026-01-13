@@ -16,7 +16,7 @@ export default function HomeContent({ setActiveSection }: HomeContentProps) {
     };
 
     return (
-      <div className="relative z-10 flex flex-column items-center md:items-start">
+      <div className="relative z-10 flex flex-column items-center md:items-start mt-12">
         <div className="text-center md:text-left">
         {/* Name - Large Typography matching reference */}
         <motion.h1

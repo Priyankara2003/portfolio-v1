@@ -75,7 +75,7 @@ function ContactForm({ onBack }: { onBack: () => void }) {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
-      className="relative z-10 w-full mt-12"
+      className="relative z-10 w-full mt-24"
     >
       <div className="flex items-center gap-4 mb-6 lg:mb-8">
         <motion.button
